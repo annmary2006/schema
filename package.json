@@ -1,0 +1,17 @@
+{
+  "name": "express-simple-starter",
+  "private": true,
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "mongoose": "^8.19.3"
+  },
+  "version": "1.0.0",
+  "description": "You're helping build the backend of a course enrollment platform. In this assignment, your task is to design a Mongoose schema to represent students, the courses they can enroll in, and related data validations.",
+  "main": "index.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
